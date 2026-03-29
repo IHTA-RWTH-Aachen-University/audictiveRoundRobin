@@ -1,0 +1,13 @@
+pages:
+  stage: deploy
+  tags:
+    - win
+  image: python:3.12
+  script:
+    - python -m pip install --no-cache-dir mkdocs mkdocs-material pymdown-extensions mkdocs-material-extensions markdown-exec mkdocstrings-python mkdocs-api-autonav
+    - mkdocs build --site-dir public
+  artifacts:
+    paths:
+      - public
+  only:
+    - "5.3"

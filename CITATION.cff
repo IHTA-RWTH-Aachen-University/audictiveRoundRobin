@@ -1,0 +1,117 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Audictive Round Robin
+message: 'If you use this software, please cite it as below.'
+type: software
+authors:
+  - given-names: Carolin
+    family-names: Breuer
+    email: carolin.breuer@akustik.rwth-aachen.de
+    orcid: 'https://orcid.org/0000-0002-6265-4371'
+    affiliation: >-
+      Institute for Hearing Technology and Acoustics, RWTH
+      Aachen University
+  - given-names: Kat
+    family-names: Mwenesongole
+    email: kat.mwenesongole@rwth-aachen.de
+    orcid: 'https://orcid.org/0000-0000-0000-0000'
+    affiliation: >-
+      Institute for Hearing Technology and Acoustics, RWTH
+      Aachen University
+  - given-names: Rouben
+    family-names: Rehman
+    email: rouben.rehman@akustik.rwth-aachen.de
+    orcid: 'https://orcid.org/0009-0003-7165-5899'
+    affiliation: >-
+      Institute for Hearing Technology and Acoustics, RWTH
+      Aachen University
+  - given-names: Sarah
+    family-names: Roßkopf
+    email: sarah.rosskopf@psychologie.uni-regensburg.de
+    affiliation: ' Department of Psychology, Clinical Psychology and Psychotherapy, University of Regensburg'
+    orcid: 'https://orcid.org/0000-0003-0059-6441'
+  - given-names: Felix
+    family-names: Stärz
+    email: felix.staerz@jade-hs.de
+    affiliation: >-
+      Institut für Hörtechnik und Audiologie Jade Hochschule
+      Oldenburg
+    orcid: 'https://orcid.org/0009-0002-5534-0574'
+  - given-names: Matthias
+    family-names: Blau
+    email: matthias.blau@jade-hs.de
+    orcid: 'https://orcid.org/0000-0003-1721-960X'
+    affiliation: >-
+      Institut für Hörtechnik und Audiologie Jade Hochschule
+      Oldenburg
+  - given-names: 'Andreas '
+    family-names: Mühlberger
+    affiliation: >-
+      Department of Psychology, Clinical Psychology and
+      Psychotherapy, University of Regensburg
+    email: andreas.muehlberger@psychologie.uni-regensburg.de
+    orcid: 'https://orcid.org/0000-0002-8352-0946'
+  - given-names: Janina
+    family-names: Fels
+    orcid: 'https://orcid.org/0000-0002-8694-7750'
+    affiliation: >-
+      Institute for Hearing Technology and Acoustics, RWTH
+      Aachen University
+    email: janina.fels@akustik.rwth-aachen.de
+  - name: >-
+      Priority Program AUDICTIVE - SPP2236: Auditory
+      Cognition in Interactive Virtual Environments
+    website: 'https://www.spp2236-audictive.de/'
+    email: audictive@akustik.rwth-aachen.de
+    alias: AUDICTIVE
+    address: Kopernikusstraße 5
+    city: Aachen
+    country: DE
+    post-code: '52074'
+  - name: >-
+      Institute for Hearing Technology and Acoustics, RWTH
+      Aachen University
+    address: Kopernikusstraße 5
+    city: Aachen
+    post-code: '52074'
+    country: DE
+    email: post@akustik.rwth-aachen.de
+    alias: IHTA
+    website: 'https://www.akustik.rwth-aachen.de/go/id/dwma/?lidx=1'
+identifiers:
+  - type: url
+    value: >-
+      https://ihta.pages.rwth-aachen.de/unreal/audictiveroundrobin/
+    description: Experiment Website
+  - type: url
+    value: 'https://www.spp2236-audictive.de/'
+    description: Project Website
+repository-code: 'https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin'
+url: >-
+  https://ihta.pages.rwth-aachen.de/unreal/audictiveroundrobin/
+abstract: >-
+  AUDICTIVE Round Robin is an experiment designed to assess
+  the reproducibility of results in audiovisual research
+  using shared virtual reality (VR) setups. We want to put
+  research data management into practice. A good exchange of
+  experiments, audiovisual scenes, and the techniques used
+  is only possible if all the various steps are well
+  documented and available. Only in this way are
+  reproducible experiments possible. The AUDICTIVE Round
+  Robin will represent one step towards more reproducible
+  research in acoustics by collecting data from different
+  institutes and systematically comparing approaches in
+  implementing and conducting listening experiments. By
+  doing this, we will be able to identify best practices and
+  pave the way for a comprehensive and reproducible study
+  design, execution, and evaluation. 
+keywords:
+  - auditory cognition
+  - virtual reality
+  - auditory localization
+  - distance perception
+  - reproducibility
+  - research data management
+license: CC-BY-NC-4.0
