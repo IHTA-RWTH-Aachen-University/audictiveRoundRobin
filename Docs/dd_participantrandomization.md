@@ -1,6 +1,6 @@
 # Participant Randomization
 
-This document describes how to generate the randomized CSV file using the provided Python script [/Additional/roundrobin_randomization.py]() and how to replace it within the Unreal Engine project.
+This document describes how to generate the randomized CSV file using the provided Python script [roundrobin_randomization.py](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin/-/blob/release/Additional/roundrobin_randomization.py?ref_type=heads) and how to replace it within the Unreal Engine project.
 
 ---
 
@@ -24,7 +24,7 @@ pip install pandas
 
 The script uses only the Python standard library in addition to `pandas`.
 
-![PIP Install](assets/assets/roundrobin_devdoc_random_installpandas.png)
+![PIP Install](assets/roundrobin_devdoc_random_installpandas.png)
 
 ---
 
@@ -75,7 +75,7 @@ python roundrobin_randomization.py --mode {ab, ba} --seed {<integer>}
 python roundrobin_randomization.py --mode ba --seed 42
 ```
 
-![Run Script](assets/assets/roundrobin_devdoc_random_runscript.png)
+![Run Script](assets/roundrobin_devdoc_random_runscript.png)
 
 ---
 
@@ -109,7 +109,7 @@ Content/DataTables/
 * The filename must be identical to the original file
 * The file must be replaced
 
-![Replace CSV](assets/assets/roundrobin_devdoc_random_copyreplace.png)
+![Replace CSV](assets/roundrobin_devdoc_random_copyreplace.png)
 
 ---
 
@@ -160,4 +160,9 @@ Reinstall dependencies if necessary:
 ```
 pip install --upgrade pandas
 ```
+
 ---
+
+<figure markdown="span">
+  ![](assets/logo_audictiveDFG_RR_small.png)
+</figure>

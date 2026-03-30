@@ -2,7 +2,7 @@
 
 The acoustic scene description includes the room model, material-dependent acoustic parameters, source and receiver directivities, and listener-specific transfer functions.
 
-All relevant data to the experiment is provided in the folder [Additional]().
+All relevant data to the experiment is provided in the folder [Additional](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin/-/tree/release/Additional?ref_type=heads).
 
 ## Approximation of Acoustic Properties Using Material Absorption
 
@@ -14,7 +14,7 @@ A widely used reference for such coefficients is provided by the Physikalisch-Te
 
 **BibTeX reference:**
 
-```bibtex
+```
 @Misc{PTB_absorption_misc,
   author       = {{Physikalisch-Technische Bundesanstalt (PTB)}},
   title        = {Tabularized absortion and scattering values},
