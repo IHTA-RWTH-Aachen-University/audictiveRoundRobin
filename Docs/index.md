@@ -31,19 +31,19 @@ Check out the [developer documentation](developer_documentation.md) for more inf
 
 
 ## Contributions and Acknowledgements
-The AUDICTIVE Round Robin is coordinated by [Carolin Breuer](https://www.akustik.rwth-aachen.de/cms/institut-fuer-hoertechnik-und-akustik/das-institut/team/medak-team/~hbihd/carolin-breuer/?allou=1) and [Janina Fels](https://www.akustik.rwth-aachen.de/cms/institut-fuer-hoertechnik-und-akustik/das-institut/team/medak-team/~ebja/janina-fels/?allou=1&lidx=1). The Unreal project and experiment design build on the previous study by [Roßkopf et al. (2024)](https://doi.org/10.1051/aacus/2024064). The code was further developed by [Kat Mwenesongole](https://github.com/kat-mwenesongole), with support from [Rouben Rehman](https://www.akustik.rwth-aachen.de/cms/institut-fuer-hoertechnik-und-akustik/das-institut/team/medak-team/~bhsvrb/rouben-rehman/?allou=1&lidx=1) ,
-[Sarah Roßkopf](https://www.uni-regensburg.de/human-sciences/psychology-muehlberger/home/team/sarah-rosskopf/index.html) , and [Felix Stärz](https://www.jade-hs.de/tgm/team/). Sarah Roßkopf and Felix Stärz also made substantial contributions to the experimental design.
+The AUDICTIVE Round Robin is coordinated by [Carolin Breuer↗](https://www.akustik.rwth-aachen.de/cms/institut-fuer-hoertechnik-und-akustik/das-institut/team/medak-team/~hbihd/carolin-breuer/?allou=1) and [Janina Fels↗](https://www.akustik.rwth-aachen.de/cms/institut-fuer-hoertechnik-und-akustik/das-institut/team/medak-team/~ebja/janina-fels/?allou=1&lidx=1). The Unreal project and experiment design build on the previous study by [Roßkopf et al. (2024)↗](https://doi.org/10.1051/aacus/2024064). The code was further developed by [Kat Mwenesongole↗](https://github.com/kat-mwenesongole), with support from [Rouben Rehman↗](https://www.akustik.rwth-aachen.de/cms/institut-fuer-hoertechnik-und-akustik/das-institut/team/medak-team/~bhsvrb/rouben-rehman/?allou=1&lidx=1) ,
+[Sarah Roßkopf↗](https://www.uni-regensburg.de/human-sciences/psychology-muehlberger/home/team/sarah-rosskopf/index.html) , and [Felix Stärz↗](https://www.jade-hs.de/tgm/team/). Sarah Roßkopf and Felix Stärz also made substantial contributions to the experimental design.
 
 We would like to thank Cosima Ermert, Lukas Aspöck, Christian Scheer, Fabian Brinkmann, and Daniel Oberfeld-Twistel for their valuable support, in particular through insightful discussions on the experimental design, task, auralization, and technical implementation.
 
 We are especially grateful to the AUDICTIVE community for their continuous engagement and collaborative spirit. Discussions within the group are thoughtful and often challenging, but always constructive and driven by a shared goal: improving the quality and relevance of the research. This supportive environment and openness to sharing expertise have been essential to shaping the study.
 
-The [Priority Program AUDICTIVE - SPP2236: Auditory Cognition in Interactive Virtual Environments](https://www.spp2236-audictive.de/) is funded by the German Research Foundation (DFG) under the project number 422686707. A list of all associated projects is available on the [DFG website](https://gepris.dfg.de/gepris/projekt/422686707?language=en) or the [project website](https://www.spp2236-audictive.de/). The AUDICTIVE [coordination fund](https://gepris.dfg.de/gepris/projekt/444532506?language=en) has the project number 444532506.  
+The [Priority Program AUDICTIVE - SPP2236: Auditory Cognition in Interactive Virtual Environments↗](https://www.spp2236-audictive.de/) is funded by the German Research Foundation (DFG) under the project number 422686707. A list of all associated projects is available on the [DFG website↗](https://gepris.dfg.de/gepris/projekt/422686707?language=en) or the [project website](https://www.spp2236-audictive.de/). The AUDICTIVE [coordination fund↗](https://gepris.dfg.de/gepris/projekt/444532506?language=en) has the project number 444532506.  
 
 ## Citation
 This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0). 
 
-If you use the software provided with the AUDICTIVE Round Robin in your work, please cite it as defined in the [CITATION.cff](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin/-/blob/5.3/CITATION.cff){target="_blank"} file or as suggested below. 
+If you use the software provided with the AUDICTIVE Round Robin in your work, please cite it as defined in the [CITATION.cff↗](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin/-/blob/5.3/CITATION.cff){target="_blank"} file or as suggested below. 
 
 ```
 @Software{audictiveRoundRobin2026,
@@ -62,7 +62,7 @@ If you use the software provided with the AUDICTIVE Round Robin in your work, pl
 Roßkopf et al. (2024)
 *The impact of binaural auralizations on sound source localization and social presence in audiovisual virtual reality: converging evidence from placement and eye-tracking paradigms.*
 Acta Acustica.
-[https://doi.org/10.1051/aacus/2024064](https://doi.org/10.1051/aacus/2024064)
+[https://doi.org/10.1051/aacus/2024064↗](https://doi.org/10.1051/aacus/2024064)
 
 ---
 

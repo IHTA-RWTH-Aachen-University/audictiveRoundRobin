@@ -24,7 +24,7 @@ Participant data is collected and processed in pseudonymized form using unique, 
 
 Each participating lab is asked to provide an individual auralization. Within the experiment, this lab-specific as well as a generic Unreal-native auralization will be tested. 
 
-The room model, room acoustic parameters, directivities and head-related transfer function are provided in the [AUDICTIVE Round Robin Git repository](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin) in the folder [Additional](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin/-/tree/feature/docu/Additional?ref_type=heads).
+The room model, room acoustic parameters, directivities and head-related transfer function are provided in the [AUDICTIVE Round Robin Git repository](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin) in the folder [Additional](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin/-/tree/release/Additional?ref_type=heads).
 
 In the previous experiment, real Genelec 8030b loudspeakers were used. The respective directivities were measured by [Blau et al. (2021)↗](https://doi.org/10.1051/aacus/2020034). As indicated below, the loudspeakers in the room and the simulated sound sources were at a height of 1.15 m. There were four different source positions relative to the participant; speaker 1: 2.80 m, 0°; speaker 2: 4.80 m, 0°; speaker 3: 2.45 m, 45°; speaker 4: 2.15 m, 90°
 
@@ -36,7 +36,7 @@ Based on the original task, sound stimuli should be played back at a level of 60
 ### Visuals
 The room model provided with the Unreal project was adapted from [Roßkopf et al. (2024)↗](https://doi.org/10.1051/aacus/2024064) and is a seminar room of the University of Regensburg (room size: 10.6 m × 7.1 m × 3.3 m, reverberation time: 0.91 s).
 
-The room model, room acoustic parameters, directivities and head-related transfer function are provided in the [AUDICTIVE Round Robin Git repository](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin) in the folder [Additional](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin/-/tree/feature/docu/Additional?ref_type=heads).
+The room model, room acoustic parameters, directivities and head-related transfer function are provided in the [AUDICTIVE Round Robin Git repository](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin) in the folder [Additional](https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin/-/tree/release/Additional?ref_type=heads).
 
 ---
 
