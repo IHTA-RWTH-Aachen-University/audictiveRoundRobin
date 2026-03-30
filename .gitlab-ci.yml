@@ -10,4 +10,4 @@ pages:
     paths:
       - public
   only:
-    - "5.3"
+    - "release"

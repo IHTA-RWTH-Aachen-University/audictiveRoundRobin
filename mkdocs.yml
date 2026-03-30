@@ -56,7 +56,9 @@ nav:
   - Log Files: logfiles.md
   - Developer Documentation: 
       - Overview: developer_documentation.md
+      - Acoustic Scene Description: dd_acousticscenedescription.md
       - Custom Auralization: dd_customauralization.md
+      - Participant Randomization: dd_participantrandomization.md
       - Blueprint Execution Structure: dd_blueprintexecutionstructure.md
 
 markdown_extensions:
