@@ -17,7 +17,7 @@ Once **Unreal Engine 5.3** (and optionally **Visual Studio 2022**) are set up, o
 
 - Downloading the repository as a **`.zip`** file via the **Code** dropdown on GitLab, or  
 - Cloning the repository using your preferred command line tool.
-We recommend using the command `git clone --branch 5.3 --single-branch https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin.git` to clone only the relevant branch. 
+We recommend using the command `git clone --branch release --single-branch https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin.git` to clone only the relevant branch. 
 
 ---
 
