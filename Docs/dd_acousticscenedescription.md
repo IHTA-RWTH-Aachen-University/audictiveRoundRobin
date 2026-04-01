@@ -23,7 +23,7 @@ A widely used reference for such coefficients is provided by the Physikalisch-Te
   url          = {https://www.ptb.de/cms/fileadmin/internet/fachabteilungen/abteilung_1/1.6_schall/1.63/abstab_wf.zip},
   keywords     = {Acoustic (parameters), Normen},
 }
-````
+```
 
 **Direct link to dataset:**
 [https://www.ptb.de/cms/fileadmin/internet/fachabteilungen/abteilung_1/1.6_schall/1.63/abstab_wf.zip](https://www.ptb.de/cms/fileadmin/internet/fachabteilungen/abteilung_1/1.6_schall/1.63/abstab_wf.zip)
@@ -51,6 +51,8 @@ By selecting appropriate coefficients from the PTB tables, each surface in the r
 4. Apply these coefficients in simulations (e.g. ray tracing, image source models).
 
 This approach allows for a simplified but effective representation of acoustic environments.
+
+---
 
 ## Directivity Information
 
