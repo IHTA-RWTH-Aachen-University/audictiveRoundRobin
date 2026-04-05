@@ -85,13 +85,15 @@ bool FPsy8LogWorker::Log(const TArray<FString>& InLine)
 	if (InLine.Num() > 0)
 	{
 		FDateTime Now = FDateTime::Now();
-		FString Str =
-			FString::Printf(TEXT("[%02d:%02d:%02d:%03d]:\t"),
-				Now.GetHour(), Now.GetMinute(), Now.GetSecond(), Now.GetMillisecond());
+		//FString Str =
+	    //FString::Printf(TEXT("[%02d:%02d:%02d:%03d]:\t"),
+		//Now.GetHour(), Now.GetMinute(), Now.GetSecond(), Now.GetMillisecond());
+				 
+		FString Str = "";
 
 		for (auto i = 0; i < InLine.Num() - 1; ++i)
 		{
-			Str += InLine[i] + "\t";
+			Str += InLine[i] + ";";
 		}
 		Str += InLine[InLine.Num() - 1];
 		Queue.Enqueue(Str);
