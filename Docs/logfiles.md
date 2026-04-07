@@ -29,7 +29,7 @@ The file name format is:
 
 ```
 
-timestamp_participantID_trials.txt
+timestamp_participantID_trials.csv
 
 ```
 
@@ -37,7 +37,7 @@ Each main trial log entry follows this structure:
 
 ```
 
-[HH:MM:SS:ms]: ParticipantID TrialNumber File Speaker Auralization Position_Speaker Position_VSpeaker
+ParticipantID; TrialNumber; File; Speaker; Auralization; Position_Speaker_X; Position_Speaker_Y; Position_VSpeaker_X; Position_VSpeaker_Y
 
 ```
 
@@ -45,7 +45,7 @@ Each main trial log entry follows this structure:
 
 ```
 
-[21:50:46:841]: P001 3 audio_03.wav Speaker_1 Unreal Built-In 45 2.5
+ABC123; 3; stimuli_03.wav; 1; Unreal; -1.0; 4.0; 0.0; 2.8
 
 ```
 
@@ -55,14 +55,13 @@ Each main trial log entry follows this structure:
 
 | Field | Description |
 |------|-------------|
-| Timestamp | Time when the event was logged |
 | Participant ID | ID entered in the dashboard |
 | Trial Number | Current trial index |
 | File | Audio file played |
 | Speaker | Active speaker |
 | Auralization | Active auralization method |
-| Position_Speaker | Position of the placed speaker relative to the participant |
-| Position_VSpeaker | Position of the virtual speaker relative to the participant (one of four fixed locations) |
+| Position_Speaker | Cartesian position of the placed speaker relative to the participant |
+| Position_VSpeaker | Cartesian position of the virtual speaker relative to the participant (one of four fixed locations) |
 
 ---
 
@@ -79,7 +78,21 @@ The file name format is:
 
 ```
 
-timestamp_participantID_ratings.txt
+timestamp_participantID_ratings.csv
+
+```
+Each rating log entry follows this structure:
+
+```
+ParticipantID; TrialNumber; Social Presence Rating; Subjective Realism Rating
+
+```
+
+### Example
+
+```
+
+ABC123; 3; 2; 5
 
 ```
 
@@ -89,11 +102,10 @@ timestamp_participantID_ratings.txt
 
 | Field | Description |
 |------|-------------|
-| Timestamp | Time when the event was logged |
 | Participant ID | ID entered in the dashboard |
+| Trial Number | Trial number at which the rating was recorded |
 | Social Presence | Likert scale rating |
 | Subjective Realism | Likert scale rating |
-| Trial Number | Trial number at which the rating was recorded |
 
 ---
 
