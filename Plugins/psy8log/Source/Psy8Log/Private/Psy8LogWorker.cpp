@@ -84,7 +84,7 @@ bool FPsy8LogWorker::Log(const TArray<FString>& InLine)
 {
 	if (InLine.Num() > 0)
 	{
-		FDateTime Now = FDateTime::Now();
+		//FDateTime Now = FDateTime::Now();
 		//FString Str =
 	    //FString::Printf(TEXT("[%02d:%02d:%02d:%03d]:\t"),
 		//Now.GetHour(), Now.GetMinute(), Now.GetSecond(), Now.GetMillisecond());
