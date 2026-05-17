@@ -1,0 +1,8 @@
+{
+	"BuildId": "27405482",
+	"Modules": 
+	{
+		"RWTHVRToolkit": "UnrealEditor-RWTHVRToolkit.dll",
+		"RWTHVRToolkitEditor": "UnrealEditor-RWTHVRToolkitEditor.dll"
+	}
+}
