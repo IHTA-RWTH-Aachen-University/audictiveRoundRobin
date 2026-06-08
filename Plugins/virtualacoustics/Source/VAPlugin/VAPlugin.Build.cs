@@ -32,9 +32,8 @@ public class VAPlugin : ModuleRules
                 "Projects",
                 "CoreUObject",
                 "Engine",
-                "DisplayCluster", 
-                "RWTHVRToolkit",
-                "RWTHVRCluster",
+                //"DisplayCluster", 
+                //"RWTHVRCluster",
                 "InputCore",
                 "Sockets",
                 "Networking",
@@ -43,7 +42,27 @@ public class VAPlugin : ModuleRules
 				// ... add other public dependencies that you statically link with here ...
 			}
 			);
-			
+		
+		if (IsPluginEnabledForTarget("RWTHVRCluster", base.Target))
+		{
+			PrivateDependencyModuleNames.Add("RWTHVRCluster");
+			PublicDependencyModuleNames.Add("DisplayCluster");
+			PublicDefinitions.Add("PLATFORM_SUPPORTS_CLUSTER=1");
+		}
+		else
+		{			
+			PublicDefinitions.Add("PLATFORM_SUPPORTS_CLUSTER=0");
+		}
+		
+		if (IsPluginEnabledForTarget("RWTHVRToolkit", base.Target))
+		{
+			PrivateDependencyModuleNames.Add("RWTHVRToolkit");
+			PublicDefinitions.Add("PLATFORM_SUPPORTS_VR_TOOLKIT=1");
+		}
+		else
+		{
+			PublicDefinitions.Add("PLATFORM_SUPPORTS_VR_TOOLKIT=0");
+		}
 		
 		PrivateDependencyModuleNames.AddRange(
 			new string[]
@@ -125,4 +144,11 @@ public class VAPlugin : ModuleRules
             );
         }
     }
+	
+	private static bool IsPluginEnabledForTarget(string PluginName, ReadOnlyTargetRules Target)
+	{
+		var PL = Plugins.GetPlugin(PluginName);
+		return PL != null && Target.ProjectFile != null && Plugins.IsPluginEnabledForTarget(PL,
+			ProjectDescriptor.FromFile(Target.ProjectFile), Target.Platform, Target.Configuration, Target.Type);
+	}
 }

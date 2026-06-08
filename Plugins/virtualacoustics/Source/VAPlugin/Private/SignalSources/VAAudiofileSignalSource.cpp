@@ -6,7 +6,12 @@
 #include "VAUtils.h"
 #include "VAPlugin.h"
 #include "SoundSource/VAAbstractSourceComponent.h"
-#include "Utility/RWTHVRUtilities.h"
+
+#if PLATFORM_SUPPORTS_CLUSTER
+#define STORE_PLAYSTATE_ON_RESPECTIVE_NODES StorePlayStateInternallyEvent.Send
+#else
+#define STORE_PLAYSTATE_ON_RESPECTIVE_NODES StorePlayStateInternally
+#endif
 
 // ****************************************************************** // 
 // ******* Initialization ******************************************* //
@@ -14,7 +19,10 @@
 
 void UVAAudiofileSignalSource::Initialize()
 {
+#if PLATFORM_SUPPORTS_CLUSTER
 	StorePlayStateInternallyEvent.Attach(this);
+#endif
+	
 	if (bInitialized)
 	{
 		FVAUtils::LogStuff("[UVAAudiofileSignalSource::Initialize()]: Signal source is already initialized, aborting...", false);
@@ -31,11 +39,13 @@ void UVAAudiofileSignalSource::Initialize()
 
 UVAAudiofileSignalSource::~UVAAudiofileSignalSource()
 {
-	if(bInitialized)
+#if PLATFORM_SUPPORTS_CLUSTER
+	if (bInitialized)
 	{
 		StorePlayStateInternallyEvent.Detach();
 		//otherwise it was never attached and would throw a warning
 	}
+#endif
 }
 
 // ****************************************************************** // 
@@ -123,12 +133,11 @@ bool UVAAudiofileSignalSource::SetLoop(const bool bLoopN)
 	}
 
 	bLoop = bLoopN;
-	
-	if (!URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAUtils::IsPrimaryOrNotCluster())
+
 	{
 		return false;
 	}
-
 	if (bLoop == bLoopN)
 	{
 		return true;
@@ -139,7 +148,7 @@ bool UVAAudiofileSignalSource::SetLoop(const bool bLoopN)
 
 bool UVAAudiofileSignalSource::SetPlayBackPosition(const float Time)
 {
-	if (!URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAUtils::IsPrimaryOrNotCluster())
 	{
 		return false;
 	}
@@ -153,9 +162,11 @@ bool UVAAudiofileSignalSource::SetPlayAction(const int Action)
 		return false;
 	}
 	InterallyStoredPlayAction = Action;
-	StorePlayStateInternallyEvent.Send(Action); //also send this to all slaves, so potentially still pending send numbers from GetPlayAction are overwritten
 
-	if (!URWTHVRUtilities::IsPrimaryNode())
+	// todo: check if it makes sense that this is called before the if below
+	STORE_PLAYSTATE_ON_RESPECTIVE_NODES(Action); //also send this to all slaves, so potentially still pending send numbers from GetPlayAction are overwritten
+	
+	if (!FVAUtils::IsPrimaryOrNotCluster())
 	{
 		return false;
 	}
@@ -200,7 +211,7 @@ int UVAAudiofileSignalSource::GetPlayAction(bool bDirectOnMaster /*= false*/)
 	//we return the internally stored action in case this is in cluster and not the master
 	//but also update the internally stored data by the one which the master can get from the VAServer
 	//However, using cluster events to sync, so new data might only be available next frame!
-	if (URWTHVRUtilities::IsPrimaryNode())
+	if (FVAUtils::IsPrimaryOrNotCluster())
 	{
 		// in case of not being in cluster mode this directly calls StorePlayStateInternally() updating InterallyStoredPlayAction directly
 		// otherwise (in cluster mode) this emits acluster event, so the internal data will be updated before next Tick
@@ -212,8 +223,9 @@ int UVAAudiofileSignalSource::GetPlayAction(bool bDirectOnMaster /*= false*/)
 			+  " of sound source " + GetOuter()->GetName()
 			+ " of actor " + Cast<UVAAbstractSourceComponent>(GetOuter())->GetOwner()->GetName(), true);
 		}
+
+		STORE_PLAYSTATE_ON_RESPECTIVE_NODES(VAServerPlayAction);
 		
-		StorePlayStateInternallyEvent.Send(VAServerPlayAction);
 		if(bDirectOnMaster)
 		{
 			return VAServerPlayAction;
@@ -225,7 +237,7 @@ int UVAAudiofileSignalSource::GetPlayAction(bool bDirectOnMaster /*= false*/)
 
 bool UVAAudiofileSignalSource::CopySignalSourceSettings(const std::string& OtherID)
 {
-	if (!URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAUtils::IsPrimaryOrNotCluster())
 	{
 		return false;
 	}

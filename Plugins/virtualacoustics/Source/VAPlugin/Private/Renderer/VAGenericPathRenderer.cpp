@@ -3,10 +3,9 @@
 
 #include "Renderer/VAGenericPathRenderer.h"
 
-#include "VAUtils.h"
-#include "VAReceiverActor.h"
 #include "SoundSource/VAAbstractSourceComponent.h"
-
+#include "VAPlugin.h"
+#include "VAReceiverActor.h"
 #include "VAStruct.h"
 
 // Sets default values

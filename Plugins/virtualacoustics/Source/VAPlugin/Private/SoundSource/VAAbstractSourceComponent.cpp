@@ -13,7 +13,6 @@
 
 #include "Components/SkeletalMeshComponent.h"		// Skeletons
 #include "Kismet/GameplayStatics.h"					// Get Actors of Class
-#include "Utility/RWTHVRUtilities.h"
 
 
 // Sets default values for this component's properties
@@ -69,7 +68,7 @@ void UVAAbstractSourceComponent::TickComponent(const float DeltaTime, const ELev
 	}
 
 
-	if (bFirstTick && URWTHVRUtilities::IsPrimaryNode())
+	if (bFirstTick && FVAUtils::IsPrimaryOrNotCluster())
 	{
 		TimeSinceUpdate = 1.0f;
 	}
@@ -173,7 +172,7 @@ void UVAAbstractSourceComponent::Initialize()
 	const std::string SoundSourceName = std::string( TCHAR_TO_UTF8(*GetName()) );
 	SoundSource = MakeShared<FVASoundSource>(GetWorld(), GetPosition(), GetRotation(), SoundPower, SoundSourceName, ExplicitRendererID);
 
-	if (URWTHVRUtilities::IsPrimaryNode())
+	if (FVAUtils::IsPrimaryOrNotCluster())
 	{
 		switch (DirectivitySetting)
 		{
@@ -250,7 +249,7 @@ bool UVAAbstractSourceComponent::SetSignalSourceID(const std::string& SignalSour
 
 bool UVAAbstractSourceComponent::ShouldSendCommand() const
 {
-	return (bInitialized && FVAPlugin::GetUseVA() && URWTHVRUtilities::IsPrimaryNode());
+	return (bInitialized && FVAPlugin::GetUseVA() && FVAUtils::IsPrimaryOrNotCluster());
 }
 
 

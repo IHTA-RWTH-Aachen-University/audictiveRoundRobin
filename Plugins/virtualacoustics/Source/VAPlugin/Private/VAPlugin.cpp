@@ -26,13 +26,15 @@
 #include "SoundSource/VAAbstractSourceComponent.h"
 
 #include "Engine.h"
-#include "Core.h"
 
-#include "Interfaces/IPluginManager.h"
 #include "Containers/UnrealString.h"
-#include "Utility/RWTHVRUtilities.h"
+#include "HRIR/VAHRIRManager.h"
+#include "Interfaces/IPluginManager.h"
+#include "SignalSources/VAAbstractSignalSource.h"
 
+#if PLATFORM_SUPPORTS_CLUSTER
 #include "IDisplayCluster.h"
+#endif
 
 #if WITH_EDITOR
 #include "Editor.h"
@@ -190,7 +192,7 @@ void FVAPlugin::AskForSettings(const FString Host, const int Port, const bool bA
 		return;
 	}
 
-	if (!URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAUtils::IsPrimaryOrNotCluster())
 	{
 		bPluginInitialized = true;
 		return;
@@ -279,7 +281,7 @@ bool FVAPlugin::CheckLibraryHandles()
 
 bool FVAPlugin::ConnectServer(const FString HostF, const int Port)
 {
-	if (!URWTHVRUtilities::IsPrimaryNode() || !bUseVA)
+	if (!FVAUtils::IsPrimaryOrNotCluster() || !bUseVA)
 	{
 		return false;
 	}
@@ -354,7 +356,7 @@ bool FVAPlugin::ResetServer()
 
 bool FVAPlugin::IsConnected()
 {
-	if (!URWTHVRUtilities::IsPrimaryNode() || !bUseVA)
+	if (!FVAUtils::IsPrimaryOrNotCluster() || !bUseVA)
 	{
 		return false;
 	}
@@ -584,7 +586,7 @@ std::string FVAPlugin::CreateSignalSourcePrototype(UVAAbstractSignalSource* Sign
 	if (!ShouldInteractWithServer())
 		return VA_SLAVE_ID_STRING;
 
-	if(SignalSource->GetPrototypeName() == "invalid")
+	if (SignalSource->GetPrototypeName() == "invalid")
 	{
 		ProcessException("FVAPluginModule::CreateSignalSourcePrototype()", FString("Trying to create unknown signal source class") );
 		return VA_INVALID_ID_STRING;
@@ -1268,11 +1270,11 @@ void FVAPlugin::SetUseVA(const bool bUseVAN)
 	bUseVA = bUseVAN;
 	if (bUseVAN)
 	{
-		ReceiverActor->RunOnAllNodesEvent.Send("useVA = true");
+		ReceiverActor->SetUseVA(true);
 	}
 	else
 	{
-		ReceiverActor->RunOnAllNodesEvent.Send("useVA = false");
+		ReceiverActor->SetUseVA(false);
 		DisconnectServer();
 	}
 	
@@ -1346,7 +1348,7 @@ bool FVAPlugin::ShouldInteractWithServer()
 		FVAUtils::LogStuff("[FVAPlugin::ShouldInteractWithServer()] Not initialized on calling this method, although it should!", true);
 	}
 
-	return (URWTHVRUtilities::IsPrimaryNode() && bUseVA && IsConnected());
+	return (FVAUtils::IsPrimaryOrNotCluster() && bUseVA && IsConnected());
 }
 
 AVAReceiverActor* FVAPlugin::GetReceiverActor()

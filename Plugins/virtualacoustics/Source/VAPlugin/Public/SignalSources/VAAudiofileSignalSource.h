@@ -5,12 +5,12 @@
 #include "VAEnums.h"
 #include "../../Private/SignalSources/VAAudiofileManager.h"
 
-
-#include "Events/DisplayClusterEventWrapper.h"
-#include <string>
-
 #include "CoreMinimal.h"
 #include "SignalSources/VAAbstractSignalSource.h"
+
+#if PLATFORM_SUPPORTS_CLUSTER
+#include "Events/DisplayClusterEventWrapper.h"
+#endif
 
 #include "VAAudiofileSignalSource.generated.h"
 
@@ -116,7 +116,10 @@ private:
 	int GetPlayAction(bool bDirectOnMaster=false);
 
 	void StorePlayStateInternally(int PlayAction);
+#if PLATFORM_SUPPORTS_CLUSTER
 	DECLARE_DISPLAY_CLUSTER_EVENT(UVAAudiofileSignalSource, StorePlayStateInternally);
+#endif
+	
 	int InterallyStoredPlayAction = -1;
 
 

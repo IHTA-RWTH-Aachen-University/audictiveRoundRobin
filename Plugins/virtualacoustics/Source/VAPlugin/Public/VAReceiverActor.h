@@ -9,7 +9,9 @@
 #include "GameFramework/Actor.h"
 #include "AuralizationMode/VAAuralizationModeController.h"
 
+#if PLATFORM_SUPPORTS_CLUSTER
 #include "Events/DisplayClusterEventWrapper.h"
+#endif
 
 #include "VAReceiverActor.generated.h"
 
@@ -153,6 +155,7 @@ public:
 	//Returns the VA receiver ID
 	int GetReceiverID() const;
 
+	void SetUseVA(const bool bUseVAN);
 
 protected:
 	// Get Walls
@@ -161,11 +164,6 @@ protected:
 	// Directivity Handling
 	TSharedPtr<FVADirectivity> GetDirectivityByMapping(FString Phoneme) const;		// SourceC
 	TSharedPtr<FVADirectivity> GetDirectivityByFileName(FString FileName);			// SourceC
-
-	
-	// Cluster Stuff
-	void RunOnAllNodes(FString Command);
-	DECLARE_DISPLAY_CLUSTER_EVENT(AVAReceiverActor, RunOnAllNodes);
 
 	// Getter Functions	
 	bool IsInitialized() const;											// SourceC
@@ -206,7 +204,12 @@ protected:
 	float TimeSinceUpdate;
 	float TotalTime;
 
+	// Cluster Stuff
+	void RunOnAllNodes(FString Command);
+#if PLATFORM_SUPPORTS_CLUSTER	
+	DECLARE_DISPLAY_CLUSTER_EVENT(AVAReceiverActor, RunOnAllNodes);
+	
 	// Event Listener Delegate
 	FOnClusterEventJsonListener ClusterEventListenerDelegate;
-
+#endif
 };

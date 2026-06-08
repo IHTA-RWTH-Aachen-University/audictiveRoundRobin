@@ -2,9 +2,6 @@
 
 #include "Renderer/VABaseRenderer.h"
 
-#include "Utility/RWTHVRUtilities.h"
-
-
 #include "VAPlugin.h"
 #include "VAUtils.h"
 
@@ -34,7 +31,7 @@ void AVABaseRenderer::BeginPlay()
 		AuralizationModeController->SetTargetRenderer(sRendererID);
 	}
 
-	if ( FVAPlugin::GetUseVA() && URWTHVRUtilities::IsPrimaryNode() )
+	if ( FVAPlugin::GetUseVA() && FVAUtils::IsPrimaryOrNotCluster() )
 	{
 		if (AuralizationModeController)
 		{
@@ -50,7 +47,6 @@ void AVABaseRenderer::BeginPlay()
 			SetRendererMute(bRendererInitiallyMuted);
 		}
 	}
-	
 }
 
 // Called every frame

@@ -1,12 +1,10 @@
 #include "VAServerLauncher.h"
 
-#include <string>
+//#include <string>
 
 #include "Misc/FileHelper.h"
 #include "SocketSubsystem.h"
 #include "GeneralProjectSettings.h"
-
-#include "Utility/RWTHVRUtilities.h"
 
 #include "VAUtils.h"
 #include "VASettings.h"
@@ -16,7 +14,7 @@
 
 bool FVAServerLauncher::RemoteStartVAServer(const FString& Host, const int Port, const FString& VersionName, const FString& VARendererIniFile, const EReproductionInput ReproductionInputType)
 {
-	if (!URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAUtils::IsPrimaryOrNotCluster())
 	{
 		return false;
 	}
@@ -129,7 +127,7 @@ bool FVAServerLauncher::StartVAServerLauncher()
 {
   //check whether we can also start the VSServer Launcher python script.
 
-	if (!URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAUtils::IsPrimaryOrNotCluster())
 	{
 		return false;
 	}
@@ -189,7 +187,7 @@ bool FVAServerLauncher::StartVAServerLauncher()
 bool FVAServerLauncher::SendFileToVAServer(const FString& RelativeFilename)
 {
 
-	if (!URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAUtils::IsPrimaryOrNotCluster())
 	{
 		return false;
 	}
@@ -284,7 +282,7 @@ bool FVAServerLauncher::SendFileToVAServer(const FString& RelativeFilename)
 
 void FVAServerLauncher::ReleaseVAServerLauncherConnection()
 {
-	if (!URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAUtils::IsPrimaryOrNotCluster())
 	{
 		return;
 	}

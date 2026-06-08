@@ -12,16 +12,20 @@
 #include "Directivity/VADirectivityManager.h"
 #include "HRIR/VAHRIRManager.h"
 
-
-#include "Cluster/DisplayClusterClusterEvent.h"
 #include "Engine/World.h"							// World
 #include "GameFramework/PlayerController.h"			// Viewport
-#include "IDisplayCluster.h"						// For Events
 #include "Camera/CameraComponent.h"
-#include "Pawn/RWTHVRPawn.h"						// VR Pawn
 #include "Kismet/GameplayStatics.h"					// Get Actors of class
-#include "Utility/RWTHVRUtilities.h"
 
+#if PLATFORM_SUPPORTS_VR_TOOLKIT
+#include "Pawn/RWTHVRPawn.h"
+#endif
+
+#if PLATFORM_SUPPORTS_CLUSTER
+#define RUN_ON_RESPECTIVE_NODES RunOnAllNodesEvent.Send
+#else
+#define RUN_ON_RESPECTIVE_NODES RunOnAllNodes
+#endif
 
 // ****************************************************************** // 
 // ******* Initialization Functions ********************************* //
@@ -43,11 +47,8 @@ void AVAReceiverActor::BeginPlay()
 
 	FVAPlugin::SetReceiverActor(this);
 
-	// Cluster Stuff for Events //
-	RunOnAllNodesEvent.Attach(this);
-
 	// CurrentReceiverActor = this;
-	if(bReconnecToVAServer && URWTHVRUtilities::IsPrimaryNode() && FVAPlugin::IsConnected())
+	if(bReconnecToVAServer && FVAUtils::IsPrimaryOrNotCluster() && FVAPlugin::IsConnected())
 	{
 		//this might be needed if different server version should be started between levels
 		FVAPlugin::DisconnectServer();
@@ -67,15 +68,19 @@ void AVAReceiverActor::BeginPlay()
 	// Ask if used or not
 	FVAPlugin::AskForSettings(GetIPAddress(), GetPort(), bAskForDebugMode, !bStartedVAServer);
 
-	if (URWTHVRUtilities::IsPrimaryNode())
+#if PLATFORM_SUPPORTS_CLUSTER	
+	// Cluster Stuff for Events //
+	RunOnAllNodesEvent.Attach(this);
+#endif
+	if (FVAUtils::IsPrimaryOrNotCluster())
 	{
 		if (FVAPlugin::GetUseVA())
 		{
-			RunOnAllNodesEvent.Send("useVA = true");
+			SetUseVA(true);
 		}
 		else
 		{
-			RunOnAllNodesEvent.Send("useVA = false");
+			SetUseVA(false);
 			return;
 		}
 	}
@@ -90,8 +95,7 @@ void AVAReceiverActor::BeginPlay()
 		return;
 	}
 
-
-	if (URWTHVRUtilities::IsPrimaryNode())
+	if (FVAUtils::IsPrimaryOrNotCluster())
 	{
 		FVAPlugin::SetScale(WorldScale);
 
@@ -127,7 +131,7 @@ void AVAReceiverActor::BeginPlay()
 		}
 
 	}
-
+	
 	// Initialize Walls for Sound Reflection
 	if (!bWallsInitialized)
 	{
@@ -149,7 +153,7 @@ void AVAReceiverActor::BeginPlay()
 		}
 	}
 
-	if (URWTHVRUtilities::IsPrimaryNode())
+	if (FVAUtils::IsPrimaryOrNotCluster())
 	{
 		//also sends it to all slaves
 		SetDebugMode(FVAPlugin::GetDebugMode());
@@ -160,8 +164,10 @@ void AVAReceiverActor::BeginPlay()
 
 void AVAReceiverActor::EndPlay(const EEndPlayReason::Type EndPlayReason)
 {
+#if PLATFORM_SUPPORTS_CLUSTER	
 	RunOnAllNodesEvent.Detach();
-
+#endif
+	
 	if(FVAPlugin::GetWasStarted())
 	{
 		DirManager->ResetManager();
@@ -195,7 +201,7 @@ void AVAReceiverActor::Tick(const float DeltaTime)
 {
 	Super::Tick(DeltaTime);
 
-	if (!FVAPlugin::GetUseVA() || !URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAPlugin::GetUseVA() || !FVAUtils::IsPrimaryOrNotCluster())
 	{
 		return;
 	}
@@ -251,22 +257,39 @@ bool AVAReceiverActor::UpdateVirtualWorldPose()
 	if(TrackingSource == ETrackingSource::VirtualRealityPawn)
 	{
 		// Auralization Pose is coupled to the Virtual Reality Pawn, e.g, HMD, CAVE
+
+		FVector ViewPos;
+		FRotator ViewRot;
+		UCameraComponent* Head = nullptr;
 		
+		
+#if PLATFORM_SUPPORTS_VR_TOOLKIT
 		ARWTHVRPawn* VirtualRealityPawn = Cast<ARWTHVRPawn>(GetWorld()->GetFirstPlayerController()->AcknowledgedPawn);
-		if (VirtualRealityPawn == nullptr)
+		if (VirtualRealityPawn)
 		{
-			return false;
-		}
+			Head = VirtualRealityPawn->HeadCameraComponent;			
+		}		
+#endif
 
-		UCameraComponent* Head = VirtualRealityPawn->HeadCameraComponent;
+		// Check if these actually always return the same. Would make the whole thing much easier...
+                if (Head)
+                {
+                        ViewPos = Head->GetComponentLocation();
+                        ViewRot = Head->GetComponentRotation();
+                }
+		else
+                {
+                        ViewPos =
+                            GetWorld()
+                                ->GetFirstPlayerController()
+                                ->PlayerCameraManager->GetCameraLocation();
+                        ViewRot =
+                            GetWorld()
+                                ->GetFirstPlayerController()
+                                ->PlayerCameraManager->GetCameraRotation();
+                }
+		
 
-		if (!Head)
-		{
-			return false;
-		}
-
-		FVector ViewPos = Head->GetComponentLocation();
-		FRotator ViewRot = Head->GetComponentRotation();
 		//Offset from ViewPoint (between eyes) to head center, rotate according to view rotation 
 		ViewPos += ViewRot.RotateVector(ViewpointToHeadcenterOffset);
 
@@ -284,7 +307,7 @@ bool AVAReceiverActor::UpdateRealWorldPose()
 
 	if (TrackingSource==ETrackingSource::VirtualRealityPawn)
 	{
-		if (!URWTHVRUtilities::IsPrimaryNode() || !FVAPlugin::GetUseVA())
+		if (!FVAUtils::IsPrimaryOrNotCluster() || !FVAPlugin::GetUseVA())
 		{
 			return false;
 		}
@@ -300,25 +323,44 @@ bool AVAReceiverActor::UpdateRealWorldPose()
 			return false;
 		}
 
-		ARWTHVRPawn* VirtualRealityPawn = Cast<ARWTHVRPawn>(PlayerController->AcknowledgedPawn);
-		if (VirtualRealityPawn == nullptr)
+		FVector ViewPos;
+		FRotator ViewRot;
+		UCameraComponent* Head = nullptr;
+
+		APawn* CurrentPawn = GetWorld()->GetFirstPlayerController()->AcknowledgedPawn;
+		
+#if PLATFORM_SUPPORTS_VR_TOOLKIT
+		ARWTHVRPawn* VirtualRealityPawn = Cast<ARWTHVRPawn>(CurrentPawn);
+		if (VirtualRealityPawn)
 		{
-			return false;
+			Head = VirtualRealityPawn->HeadCameraComponent;			
+		}		
+#endif
+
+		// Check if these actually always return the same. Would make the whole thing much easier...
+		if (Head)
+		{
+			ViewPos = Head->GetComponentLocation();
+			ViewRot = Head->GetComponentRotation();
 		}
-
-		USceneComponent* Head = VirtualRealityPawn->HeadCameraComponent;
-
-		if (!Head)
+		else
 		{
-			return false;
+			ViewPos =
+			    GetWorld()
+				->GetFirstPlayerController()
+				->PlayerCameraManager->GetCameraLocation();
+			ViewRot =
+			    GetWorld()
+				->GetFirstPlayerController()
+				->PlayerCameraManager->GetCameraRotation();
 		}
 
 		// calculate positions
-		const FQuat InverseOriginRot = VirtualRealityPawn->GetActorQuat().Inverse(); //Inverse Quaternion of Actor in Virtual World
-		const FVector HeadCenter = Head->GetComponentLocation() + Head->GetComponentRotation().RotateVector(ViewpointToHeadcenterOffset); //Location of Head Center in Virtual World
+		const FQuat InverseOriginRot = CurrentPawn->GetActorQuat().Inverse(); //Inverse Quaternion of Actor in Virtual World
+		const FVector HeadCenter = ViewPos + ViewRot.RotateVector(ViewpointToHeadcenterOffset); //Location of Head Center in Virtual World
 		const FVector Pos = InverseOriginRot.RotateVector(
-			HeadCenter - VirtualRealityPawn->GetActorLocation()); //Get position by subtraction virtual origin
-		const FQuat Quat = InverseOriginRot * Head->GetComponentQuat();
+			HeadCenter - CurrentPawn->GetActorLocation()); //Get position by subtraction virtual origin
+		const FQuat Quat = InverseOriginRot * ViewRot.Quaternion();
 
 		return FVAPlugin::SetSoundReceiverRealWorldPose(ReceiverID, Pos, Quat.Rotator());
 	}
@@ -446,9 +488,18 @@ UVAAuralizationModeController* AVAReceiverActor::GetAuralizationModeController()
 	return AuralizationModeController;
 }
 
-int AVAReceiverActor::GetReceiverID() const
+int AVAReceiverActor::GetReceiverID() const { return ReceiverID; }
+
+void AVAReceiverActor::SetUseVA(const bool bUseVAN)
 {
-	return ReceiverID;
+	if (bUseVAN)
+	{
+		RUN_ON_RESPECTIVE_NODES("useVA = true");
+	}
+	else
+	{
+		RUN_ON_RESPECTIVE_NODES("useVA = false");
+	}
 }
 
 int AVAReceiverActor::GetUpdateRate() const
@@ -475,11 +526,11 @@ void AVAReceiverActor::SetDebugMode(const bool bDebugMode)
 {
 	if (bDebugMode)
 	{
-		RunOnAllNodesEvent.Send("debugMode = true");
+		RUN_ON_RESPECTIVE_NODES("debugMode = true");
 	}
 	else
 	{
-		RunOnAllNodesEvent.Send("debugMode = false");
+		RUN_ON_RESPECTIVE_NODES("debugMode = false");
 	}
 }
 

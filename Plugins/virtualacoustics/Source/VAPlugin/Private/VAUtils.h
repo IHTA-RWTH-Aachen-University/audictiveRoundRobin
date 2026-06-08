@@ -2,7 +2,9 @@
 
 #pragma once
 
-#include "Core.h"
+#if PLATFORM_SUPPORTS_CLUSTER
+#include "Utility/RWTHVRClusterUtilities.h"
+#endif
 
 DECLARE_LOG_CATEGORY_EXTERN(VALog, Log, All);
 
@@ -35,4 +37,12 @@ public:
 	// Log into VALog
 	static void LogStuff(FString Text, bool Error = false);
 
+        static bool IsPrimaryOrNotCluster() {
+#if PLATFORM_SUPPORTS_CLUSTER
+          return !URWTHVRClusterUtilities::IsRoomMountedMode() ||
+                 URWTHVRClusterUtilities::IsPrimaryNode();
+#else
+          return true;
+#endif
+        }
 };

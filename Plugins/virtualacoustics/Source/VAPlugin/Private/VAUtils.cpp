@@ -2,16 +2,13 @@
 
 #include "VAUtils.h"
 
-#include "VAPlugin.h"
-
 #include "VA.h"
-#include "Utility/RWTHVRUtilities.h"
 
 DEFINE_LOG_CATEGORY(VALog);
 
 void FVAUtils::OpenMessageBox(const FString Text, const bool bError)
 {
-	if (!URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAUtils::IsPrimaryOrNotCluster())
 	{
 		return;
 	}
@@ -32,11 +29,6 @@ bool FVAUtils::CheckLibraryHandle(const void* LibraryHandle)
 
 bool FVAUtils::FVecToVAVec3(FVector& VecF, VAVec3& VecVA)
 {
-	if (&VecF == nullptr || &VecVA == nullptr)
-	{	
-		return false;
-	}
-
 	VecVA.Set(VecF.X, VecF.Y, VecF.Z);
 
 	return true;
@@ -89,11 +81,6 @@ FRotator FVAUtils::ToVACoordinateSystem(const FRotator RotF)
 
 bool FVAUtils::FQuatToVAQuat(FQuat& QuatF, VAQuat& QuatVA)
 {
-	if (&QuatF == nullptr || &QuatVA == nullptr)
-	{	
-		return false;
-	}
-
 	QuatVA.Set(QuatF.X, QuatF.Y, QuatF.Z, QuatF.W);
 
 	return true;

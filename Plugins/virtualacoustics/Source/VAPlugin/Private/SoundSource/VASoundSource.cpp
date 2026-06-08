@@ -8,7 +8,6 @@
 #include "SoundSource/VASoundSourceRepresentation.h"
 
 #include "Engine/World.h"
-#include "Utility/RWTHVRUtilities.h"
 
 
 // ****************************************************************** // 
@@ -74,7 +73,7 @@ void FVASoundSource::SetPosition(const FVector NewPosition)
 {
 	Position = NewPosition;
 
-	if (!FVAPlugin::SetSoundSourcePosition(SoundSourceID, Position) && URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAPlugin::SetSoundSourcePosition(SoundSourceID, Position) && FVAUtils::IsPrimaryOrNotCluster())
 	{
 		FVAUtils::LogStuff("[FVASoundSource::SetPosition()]:" +
 			FString(" Could not set sound source position in VA. Position of visual and auditive representation might mismatch now."), true);
@@ -87,7 +86,7 @@ void FVASoundSource::SetRotation(const FRotator NewRotation)
 {
 	Rotation = NewRotation;
 
-	if (!FVAPlugin::SetSoundSourceRotation(SoundSourceID, Rotation) && URWTHVRUtilities::IsPrimaryNode())
+	if (!FVAPlugin::SetSoundSourceRotation(SoundSourceID, Rotation) && FVAUtils::IsPrimaryOrNotCluster())
 	{
 		FVAUtils::LogStuff("[FVASoundSource::SetRotation()]:" +
 			FString(" Could not set sound source rotation in VA. Orientation of visual and auditive representation might mismatch now."), true);
