@@ -1,13 +1,11 @@
 pages:
   stage: deploy
+  image: python:latest
   tags:
-    - win
-  image: python:3.12
+    - win 
   script:
-    - python -m pip install --no-cache-dir mkdocs mkdocs-material pymdown-extensions mkdocs-material-extensions markdown-exec mkdocstrings-python mkdocs-api-autonav
-    - mkdocs build --site-dir public
-  artifacts:
-    paths:
-      - public
+    - pip install zensical
+    - zensical build --clean
+  publish: site
   only:
     - "release"
