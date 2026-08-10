@@ -5,7 +5,8 @@ pages:
     - win 
   script:
     - pip install zensical
+    - cd Docs
     - zensical build --clean
-  publish: site
+  publish: Docs/site
   only:
     - "release"
