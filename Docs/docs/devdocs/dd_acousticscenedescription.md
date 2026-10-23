@@ -58,6 +58,9 @@ This approach allows for a simplified but effective representation of acoustic e
 
 In addition to material properties, sound source and receiver directivity play an important role in acoustic simulations.
 
+The loudspeaker directivity dataset used in this experiment can be found here:
+[https://zenodo.org/records/21486919](https://zenodo.org/records/21486919)
+
 Further information on directivity models can be found here:
 [https://acta-acustica.edpsciences.org/articles/aacus/full_html/2021/01/aacus200050/aacus200050.html](https://acta-acustica.edpsciences.org/articles/aacus/full_html/2021/01/aacus200050/aacus200050.html)
 
