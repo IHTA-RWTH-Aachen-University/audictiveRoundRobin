@@ -1,0 +1,1091 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="AUDICTIVE Round Robin is an experiment designed to assess the reproducibility of results in audiovisual research using shared virtual reality (VR) setups.">
+      
+      
+        <meta name="author" content="Carolin Breuer and Kat Mwenesongole and Rouben Rehman and Sarah Roßkopf and Felix Stärz and Matthias Blau and Andreas Mühlberger and Janina Fels">
+      
+      
+      
+      
+      
+        <link rel="next" href="../installation/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/roundrobin.png">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Introduction - Audictive Round Robin</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.e442bf79.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Audictive Round Robin" class="md-header__button md-logo" aria-label="Audictive Round Robin" data-md-component="logo">
+      
+  <img src="../assets/roundrobin.png" alt="Audictive Round Robin">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Audictive Round Robin
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Introduction
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Audictive Round Robin" class="md-nav__button md-logo" aria-label="Audictive Round Robin" data-md-component="logo">
+      
+  <img src="../assets/roundrobin.png" alt="Audictive Round Robin">
+
+    </a>
+    Audictive Round Robin
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Introduction
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Introduction
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#priority-program-audictive-spp2236-auditory-cognition-in-interactive-virtual-environments" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Priority Program AUDICTIVE - SPP2236: Auditory Cognition in Interactive Virtual Environments
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#experimental-test-case" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Experimental Test Case
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#research-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Research Questions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#participation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Participation
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Participation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#who-can-participate" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Who can participate?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-should-you-participate" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Why should you participate?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-would-you-need-to-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What would you need to do?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#great-im-in-how-do-i-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Great, I'm in! How do I start?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#target-participation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Target Participation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-publications" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Related Publications
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contributions-and-acknowledgements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contributions and Acknowledgements
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#licence" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Licence
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Installation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../projectstructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Project Structure
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../experiment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Experiment
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logfiles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Log Files
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Developer Documentation
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Developer Documentation
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../devdocs/dd_overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Overview
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../devdocs/dd_acousticscenedescription/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Acoustic Scene Description
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../devdocs/dd_participantrandomization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Participant Randomization
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../devdocs/dd_blueprintexecutionstructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Blueprint Execution Structure
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#priority-program-audictive-spp2236-auditory-cognition-in-interactive-virtual-environments" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Priority Program AUDICTIVE - SPP2236: Auditory Cognition in Interactive Virtual Environments
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#experimental-test-case" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Experimental Test Case
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#research-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Research Questions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#participation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Participation
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Participation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#who-can-participate" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Who can participate?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-should-you-participate" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Why should you participate?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-would-you-need-to-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What would you need to do?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#great-im-in-how-do-i-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Great, I'm in! How do I start?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#target-participation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Target Participation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-publications" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Related Publications
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contributions-and-acknowledgements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contributions and Acknowledgements
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#licence" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Licence
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<p>The <strong>AUDICTIVE Round Robin</strong> is an experiment designed to assess the reproducibility of results in audiovisual research using shared virtual reality (VR) setups. We want to put research data management into practice. A good exchange of experiments, audiovisual scenes, and the technique used is only possible if all the various steps are well documented and available. Only in this way are reproducible experiments possible.</p>
+<p>The <strong>AUDICTIVE Round Robin</strong> represents one step towards more reproducible research in acoustics by collecting data from different institutes and systematically comparing approaches in implementing and conducting listening experiments. By doing this, we will be able to identify best practices and pave the way for a comprehensive and reproducible study design, execution, and evaluation.</p>
+<hr />
+<h2 id="priority-program-audictive-spp2236-auditory-cognition-in-interactive-virtual-environments">Priority Program AUDICTIVE - SPP2236: Auditory Cognition in Interactive Virtual Environments<a class="headerlink" href="#priority-program-audictive-spp2236-auditory-cognition-in-interactive-virtual-environments" title="Permanent link">&para;</a></h2>
+<p>AUDICTIVE is a priority program funded by the German Research Foundation. It's main goald are investigating how virtual reality (VR) can be used to study auditory perception and cognition in realistic, interactive environments, while also assessing how well VR systems can reproduce and control the sensory cues required for such research. The program focuses on the role of acoustics in human cognition, including the generation and evaluation of complex auditory scenes and multimodal cues.</p>
+<p>By bringing together acoustics, cognitive psychology, and VR/computer science, AUDICTIVE bridges fundamental research on auditory cognition with advanced VR technologies. It enables context-rich hearing research through interactive auditory environments and fosters cross-disciplinary collaboration to develop validated methods and systems.</p>
+<p>An open science approach supports shared data, standardized evaluation frameworks, and quality assessment of both cognitive findings and VR implementations. Overall, AUDICTIVE aims to advance understanding of hearing in real-life scenarios and to establish “auditory-cognition-validated” VR technology.</p>
+<p>For further details on the priority program AUDICTIVE, please refer to <a href="https://www.spp2236-audictive.de/">SPP2236-AUDICTIVE↗</a>.</p>
+<hr />
+<h2 id="experimental-test-case">Experimental Test Case<a class="headerlink" href="#experimental-test-case" title="Permanent link">&para;</a></h2>
+<p>For this purpose, an audiovisual distance perception and localization task using a pointer method introduced by <a href="https://doi.org/10.1051/aacus/2024064">Roßkopf et al. (2024)↗</a> was selected as a test case.</p>
+<p>In the experiment:</p>
+<ul>
+<li>Participants stand at a fixed position in a virtual room via a head-mounted display (HMD).</li>
+<li>Head rotations are allowed (3 degrees of freedom).</li>
+<li>Acoustic signals are presented at predefined positions within the virtual environment.</li>
+<li>After each sound, participants place a virtual loudspeaker at the perceived position of the sound source.</li>
+</ul>
+<p>This repository provides the reference implementation of the virtual environment used in the experiment.</p>
+<hr />
+<h2 id="research-questions">Research Questions<a class="headerlink" href="#research-questions" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Research Data Management:</strong> Which information needs to be provided in a paper or a data publication to allow reproducibility?</li>
+<li><strong>Reproducibility:</strong> Which variance is introduced by the research facility, equipment or experimenter when the software and reproduction are kept constant, i.e., the same experiment using the same code is performed in different facilities?</li>
+<li><strong>Reproducibility:</strong> Which variance is introduced by the auralization software that varies over laboratories, i.e., the same experiment is performed but using the lab-specific auralization?</li>
+</ul>
+<hr />
+<h2 id="participation">Participation<a class="headerlink" href="#participation" title="Permanent link">&para;</a></h2>
+<p>We are looking to scale this study to ensure diverse environmental testing across different labs and institutions.</p>
+<h3 id="who-can-participate">Who can participate?<a class="headerlink" href="#who-can-participate" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Any laboratory with VR equipment (and an auralization software).</li>
+</ul>
+<h3 id="why-should-you-participate">Why should you participate?<a class="headerlink" href="#why-should-you-participate" title="Permanent link">&para;</a></h3>
+<ul>
+<li>You will help shed light on the potential reproducibility crisis.</li>
+<li>Advertisement for your auralization software.</li>
+<li>Our gratitude by acknowledging your participation in a potential journal publication.</li>
+<li>Fun of investigating the differences between laboratories and auralization approaches.</li>
+</ul>
+<h3 id="what-would-you-need-to-do">What would you need to do?<a class="headerlink" href="#what-would-you-need-to-do" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Contact Carolin Breuer at <a href="mailto:audictive@akustik.rwth-aachen.de">audictive@akustik.rwth-aachen.de</a> to get an Institute ID. </li>
+<li>Download / clone the <a href="https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin">Unreal project from Git</a> </li>
+<li>Integrate your own auralization in an existing Unreal project</li>
+<li>Conduct a listening experiment on the placement task by <a href="https://doi.org/10.1051/aacus/2024064">Roßkopf et al. (2024)↗</a> with a generic auralization and your lab-specific auralization</li>
+<li>Fill in a <a href="https://www.soscisurvey.de/audictive_roundrobin/">questionnaire↗</a> on the hard- and software used, as well as your lab-specific procedure, and challenges that arose within the preparation and conduction of the experiment</li>
+<li>Upload all anonymized data to be evaluated by us</li>
+</ul>
+<h3 id="great-im-in-how-do-i-start">Great, I'm in! How do I start?<a class="headerlink" href="#great-im-in-how-do-i-start" title="Permanent link">&para;</a></h3>
+<p>To participate in the <strong>AUDICTIVE Round Robin</strong>, please contact Carolin Breuer at <a href="mailto:audictive@akustik.rwth-aachen.de">audictive@akustik.rwth-aachen.de</a> to get an Institute ID. </p>
+<p>To setup the experiment, follow the detailed <a href="../">Getting started</a> guide below.</p>
+<p>Once you have completed your experimental runs, please submit them by uploading them to the <a href="https://www.soscisurvey.de/audictive_roundrobin/">questionnaire↗</a> or sending them to <a href="mailto:audictive@akustik.rwth-aachen.de">audictive@akustik.rwth-aachen.de</a>.</p>
+<p>You want to collaborate more closely?
+Feel free to contact us if you would like to help in the evaluation and/or writing of the journal publication at <a href="mailto:audictive@akustik.rwth-aachen.de">audictive@akustik.rwth-aachen.de</a></p>
+<p>For further details on the AUDICTIVE program, please refer to <a href="https://www.spp2236-audictive.de/">SPP2236-AUDICTIVE↗</a>.</p>
+<hr />
+<h2 id="target-participation">Target Participation<a class="headerlink" href="#target-participation" title="Permanent link">&para;</a></h2>
+<p>We are aiming at a sample size of 20 participants per participating locations. There is funding available for participant reimbursement and for potential student assistants to help conduct the experiment.</p>
+<hr />
+<h2 id="related-publications">Related Publications<a class="headerlink" href="#related-publications" title="Permanent link">&para;</a></h2>
+<p>Roßkopf et al. (2024)
+<em>The impact of binaural auralizations on sound source localization and social presence in audiovisual virtual reality: converging evidence from placement and eye-tracking paradigms.</em>
+Acta Acustica.
+<a href="https://doi.org/10.1051/aacus/2024064">https://doi.org/10.1051/aacus/2024064</a></p>
+<hr />
+<h2 id="contributions-and-acknowledgements">Contributions and Acknowledgements<a class="headerlink" href="#contributions-and-acknowledgements" title="Permanent link">&para;</a></h2>
+<p>The AUDICTIVE Round Robin is coordinated by <a href="https://www.akustik.rwth-aachen.de/cms/institut-fuer-hoertechnik-und-akustik/das-institut/team/medak-team/~hbihd/carolin-breuer/?allou=1">Carolin Breuer↗</a> and <a href="https://www.akustik.rwth-aachen.de/cms/institut-fuer-hoertechnik-und-akustik/das-institut/team/medak-team/~ebja/janina-fels/?allou=1&amp;lidx=1">Janina Fels↗</a>. The Unreal project and experiment design build on the previous study by <a href="https://doi.org/10.1051/aacus/2024064">Roßkopf et al. (2024)↗</a>. The code was further developed by <a href="https://github.com/kat-mwenesongole">Kat Mwenesongole↗</a>, with support from <a href="https://www.akustik.rwth-aachen.de/cms/institut-fuer-hoertechnik-und-akustik/das-institut/team/medak-team/~bhsvrb/rouben-rehman/?allou=1&amp;lidx=1">Rouben Rehman↗</a> ,
+<a href="https://www.uni-regensburg.de/human-sciences/psychology-muehlberger/home/team/sarah-rosskopf/index.html">Sarah Roßkopf↗</a> , and <a href="https://www.jade-hs.de/tgm/team/">Felix Stärz↗</a>. Sarah Roßkopf and Felix Stärz also made substantial contributions to the experimental design.</p>
+<p>We would like to thank Cosima Ermert, Lukas Aspöck, Christian Scheer, Fabian Brinkmann, and Daniel Oberfeld-Twistel for their valuable support, in particular through insightful discussions on the experimental design, task, auralization, and technical implementation.</p>
+<p>We are especially grateful to the AUDICTIVE community for their continuous engagement and collaborative spirit. Discussions within the group are thoughtful and often challenging, but always constructive and driven by a shared goal: improving the quality and relevance of the research. This supportive environment and openness to sharing expertise have been essential to shaping the study.</p>
+<p>The <a href="https://www.spp2236-audictive.de/">Priority Program AUDICTIVE - SPP2236: Auditory Cognition in Interactive Virtual Environments↗</a> is funded by the German Research Foundation (DFG) under the project number 422686707. A list of all associated projects is available on the <a href="https://gepris.dfg.de/gepris/projekt/422686707?language=en">DFG website↗</a> or the <a href="https://www.spp2236-audictive.de/">project website</a>. The AUDICTIVE <a href="https://gepris.dfg.de/gepris/projekt/444532506?language=en">coordination fund↗</a> has the project number 444532506.  </p>
+<hr />
+<h2 id="licence">Licence<a class="headerlink" href="#licence" title="Permanent link">&para;</a></h2>
+<p>This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0). </p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@Software{audictiveRoundRobin2026,
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  abstract     = {AUDICTIVE Round Robin is an experiment designed to assess the reproducibility of results in audiovisual research using shared virtual reality (VR) setups. We want to put research data management into practice. A good exchange of experiments, audiovisual scenes, and the techniques used is only possible if all the various steps are well documented and available. Only in this way are reproducible experiments possible. The AUDICTIVE Round Robin will represent one step towards more reproducible research in acoustics by collecting data from different institutes and systematically comparing approaches in implementing and conducting listening experiments. By doing this, we will be able to identify best practices and pave the way for a comprehensive and reproducible study design, execution, and evaluation.},
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  author       = {Carolin Breuer and Kat Mwenesongole and Rouben Rehman and Sarah Roßkopf and Felix Stärz and Matthias Blau and Andreas Mühlberger and Janina Fels},
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>  eprint       = {https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin},
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>  howpublished = {online},
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>  title        = {AUDICTIVE Round Robin},
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>  url          = {https://ihta.pages.rwth-aachen.de/unreal/audictiveroundrobin/},
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>  year         = {2026},
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>}
+</span></code></pre></div>
+<figure>
+  <img alt="" src="../assets/logo_audictiveDFG_RR_small.png" />
+</figure>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+        
+          
+          <a href="../installation/" class="md-footer__link md-footer__link--next" aria-label="Next: Installation">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Installation
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy 2026 Institute for Hearing Technology and Acoustics (IHTA), RWTH Aachen University    
+
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.sections","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+    
+  </body>
+</html>

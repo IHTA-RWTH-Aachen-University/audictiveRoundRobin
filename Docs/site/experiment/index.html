@@ -1,0 +1,1288 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="AUDICTIVE Round Robin is an experiment designed to assess the reproducibility of results in audiovisual research using shared virtual reality (VR) setups.">
+      
+      
+        <meta name="author" content="Carolin Breuer and Kat Mwenesongole and Rouben Rehman and Sarah Roßkopf and Felix Stärz and Matthias Blau and Andreas Mühlberger and Janina Fels">
+      
+      
+      
+      
+        <link rel="prev" href="../projectstructure/">
+      
+      
+        <link rel="next" href="../logfiles/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/roundrobin.png">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Experiment - Audictive Round Robin</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.e442bf79.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Audictive Round Robin" class="md-header__button md-logo" aria-label="Audictive Round Robin" data-md-component="logo">
+      
+  <img src="../assets/roundrobin.png" alt="Audictive Round Robin">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Audictive Round Robin
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Experiment
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Audictive Round Robin" class="md-nav__button md-logo" aria-label="Audictive Round Robin" data-md-component="logo">
+      
+  <img src="../assets/roundrobin.png" alt="Audictive Round Robin">
+
+    </a>
+    Audictive Round Robin
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Introduction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Installation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../projectstructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Project Structure
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Experiment
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Experiment
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#placement-task" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Placement Task
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pseudonymized-data-collection" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Pseudonymized Data Collection
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#audiovisual-presentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Audiovisual Presentation
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Audiovisual Presentation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#acoustics" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Acoustics
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#visuals" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Visuals
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#experiment-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Experiment Structure
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#participant-screening" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Participant Screening
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#introduction-and-instructions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Introduction and Instructions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#training" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Training
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Training">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#placement-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Placement Practice
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rating-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rating Practice
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#main-task" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Main Task
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Main Task">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#trial-count-and-pauses" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Trial Count and Pauses
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trial-loop" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Trial Loop
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ratings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ratings
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#after-experiment-questionnaire" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        After-Experiment Questionnaire
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logfiles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Log Files
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Developer Documentation
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Developer Documentation
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../devdocs/dd_overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Overview
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../devdocs/dd_acousticscenedescription/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Acoustic Scene Description
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../devdocs/dd_participantrandomization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Participant Randomization
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../devdocs/dd_blueprintexecutionstructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Blueprint Execution Structure
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#placement-task" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Placement Task
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pseudonymized-data-collection" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Pseudonymized Data Collection
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#audiovisual-presentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Audiovisual Presentation
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Audiovisual Presentation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#acoustics" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Acoustics
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#visuals" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Visuals
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#experiment-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Experiment Structure
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#participant-screening" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Participant Screening
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#introduction-and-instructions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Introduction and Instructions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#training" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Training
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Training">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#placement-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Placement Practice
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rating-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rating Practice
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#main-task" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Main Task
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Main Task">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#trial-count-and-pauses" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Trial Count and Pauses
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trial-loop" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Trial Loop
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ratings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ratings
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#after-experiment-questionnaire" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        After-Experiment Questionnaire
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="experiment">Experiment<a class="headerlink" href="#experiment" title="Permanent link">&para;</a></h1>
+<p>This document describes the structure and flow of the sample experiment implemented in the project.</p>
+<hr />
+<h2 id="placement-task">Placement Task<a class="headerlink" href="#placement-task" title="Permanent link">&para;</a></h2>
+<p>In the placement task according to <a href="https://doi.org/10.1051/aacus/2024064">Roßkopf et al. (2024)↗</a>, the participants are presented acoustic stimuli, which they need to locate. They place a virtual loudspeaker model within the room to indicate the perceived sound location.  </p>
+<p>Before the experiment, information on the task is provided via slides projected onto the wall at the front of the room. </p>
+<hr />
+<h2 id="pseudonymized-data-collection">Pseudonymized Data Collection<a class="headerlink" href="#pseudonymized-data-collection" title="Permanent link">&para;</a></h2>
+<p>Participant data is collected and processed in pseudonymized form using unique, non-identifying participant IDs. These IDs consist of a study site identifier and an internally assigned participant number and do not contain personal information. Any information that could link data to individuals is stored separately and securely with restricted access.</p>
+<hr />
+<h2 id="audiovisual-presentation">Audiovisual Presentation<a class="headerlink" href="#audiovisual-presentation" title="Permanent link">&para;</a></h2>
+<h3 id="acoustics">Acoustics<a class="headerlink" href="#acoustics" title="Permanent link">&para;</a></h3>
+<p>Each participating lab is asked to provide an individual auralization. Within the experiment, this lab-specific as well as a generic Unreal-native auralization will be tested. </p>
+<p>The room model, room acoustic parameters, directivities and head-related transfer function are provided in the <a href="https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin">AUDICTIVE Round Robin Git repository</a> in the folder <a href="https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin/-/tree/release/Additional?ref_type=heads">Additional</a>.</p>
+<p>In the previous experiment, real Genelec 8030b loudspeakers were used. The respective directivities were measured by <a href="https://doi.org/10.1051/aacus/2020034">Blau et al. (2021)↗</a>. As indicated below, the loudspeakers in the room and the simulated sound sources were at a height of 1.15 m. There were four different source positions relative to the participant; speaker 1: 2.80 m, 0°; speaker 2: 4.80 m, 0°; speaker 3: 2.45 m, 45°; speaker 4: 2.15 m, 90°</p>
+<p>Based on the original task, sound stimuli should be played back at a level of 60 dB measured from loudspeaker position 1. </p>
+<p><img alt="ExperimentSetup" src="../assets/roundrobin_experiment_setup.png" /></p>
+<h3 id="visuals">Visuals<a class="headerlink" href="#visuals" title="Permanent link">&para;</a></h3>
+<p>The room model provided with the Unreal project was adapted from <a href="https://doi.org/10.1051/aacus/2024064">Roßkopf et al. (2024)↗</a> and is a seminar room of the University of Regensburg (room size: 10.6 m × 7.1 m × 3.3 m, reverberation time: 0.91 s).</p>
+<p>The room model, room acoustic parameters, directivities and head-related transfer function are provided in the <a href="https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin">AUDICTIVE Round Robin Git repository</a> in the folder <a href="https://git.rwth-aachen.de/ihta/unreal/audictiveroundrobin/-/tree/release/Additional?ref_type=heads">Additional</a>.</p>
+<hr />
+<h2 id="experiment-structure">Experiment Structure<a class="headerlink" href="#experiment-structure" title="Permanent link">&para;</a></h2>
+<p>The experiment proceeds in the following order:</p>
+<p>Offline:</p>
+<div class="language-text highlight"><pre><span></span><code>1. **Participant Screening**
+</code></pre></div>
+<p>In VR: </p>
+<div class="language-text highlight"><pre><span></span><code>2. **Introduction and Instructions**
+
+3. **Training**
+
+4. **Main Task** (includes intermediate ratings)
+</code></pre></div>
+<p>Offline via SosciSurvey </p>
+<div class="language-text highlight"><pre><span></span><code>5. **After-Experiment Questionnaire**
+</code></pre></div>
+<h2 id="_1"><img alt="ExperimentStructure" src="../assets/roundrobin_experiment_structure.png" /><a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<h2 id="participant-screening">Participant Screening<a class="headerlink" href="#participant-screening" title="Permanent link">&para;</a></h2>
+<p>Participants are required to have normal hearing and (corrected to) normal vision. Further, demographics (gender and age) are assessed. </p>
+<hr />
+<h2 id="introduction-and-instructions">Introduction and Instructions<a class="headerlink" href="#introduction-and-instructions" title="Permanent link">&para;</a></h2>
+<p>During this phase, the participant is instructed on:</p>
+<ul>
+<li>
+<p>How to navigate the slides using the <strong>continue</strong> action<br />
+  (Vive - <strong>Trackpad Button</strong>, Oculus - <strong>X / A Press</strong>, Windows Mixed Reality - <strong>Trackpad Button</strong>)</p>
+</li>
+<li>
+<p>How to place the <strong>speaker</strong> in the scene using the <strong>confirm</strong> action<br />
+  (Vive - <strong>Trigger</strong>, Oculus - <strong>Trigger</strong>, Windows Mixed Reality - <strong>Trigger</strong>)</p>
+</li>
+<li>
+<p>How to give <strong>ratings</strong> using the <strong>left</strong> and <strong>right</strong> actions<br />
+  (Vive - <strong>Trackpad Left / Right</strong>, Oculus - <strong>Thumbstick Left / Right</strong>, Windows Mixed Reality - <strong>Thumbstick Left / Right</strong>)</p>
+</li>
+</ul>
+<p><img alt="Instructions" src="../assets/roundrobin_experiment_instructions.png" /></p>
+<hr />
+<h2 id="training">Training<a class="headerlink" href="#training" title="Permanent link">&para;</a></h2>
+<h3 id="placement-practice">Placement Practice<a class="headerlink" href="#placement-practice" title="Permanent link">&para;</a></h3>
+<p>The placement practice phase consists of <strong>three steps</strong>.<br />
+These steps <strong>do not involve any audio</strong> and are intended to teach the participant how to place speakers within the room.</p>
+<ul>
+<li>A <strong>target</strong> is placed on the floor</li>
+<li>The participant must position the <strong>speaker above the target</strong> to proceed</li>
+</ul>
+<p><img alt="Practice Placement" src="../assets/roundrobin_experiment_practicetrials_1.png" /></p>
+<h3 id="rating-practice">Rating Practice<a class="headerlink" href="#rating-practice" title="Permanent link">&para;</a></h3>
+<p>The rating practice phase consists of <strong>three steps</strong>.</p>
+<ul>
+<li>The <strong>rating scale</strong> is shown</li>
+<li>The participant must input the <strong>instructed rating</strong> to proceed</li>
+</ul>
+<p><img alt="Practice Rating" src="../assets/roundrobin_experiment_practicetrials_2.png" /></p>
+<hr />
+<h2 id="main-task">Main Task<a class="headerlink" href="#main-task" title="Permanent link">&para;</a></h2>
+<p>In the main experiment, the participant is tasked with <strong>estimating the position and distance of an audio source</strong> from their current position.</p>
+<p><img alt="Main Trials" src="../assets/roundrobin_experiment_maintrials.png" /></p>
+<p>The participant indicates their estimate by:</p>
+<ul>
+<li>Selecting a location where they believe the audio source is</li>
+<li>A <strong>speaker appears only after</strong> the location has been selected</li>
+</ul>
+<h3 id="trial-count-and-pauses">Trial Count and Pauses<a class="headerlink" href="#trial-count-and-pauses" title="Permanent link">&para;</a></h3>
+<p>In the experiment, four possible sound source positions are rated, which are each repeated 30 times. </p>
+<ul>
+<li>The experiment consists of <strong>240 trials</strong> in total</li>
+<li>Four randomized sound source positions.</li>
+<li>Each stimulus is repeated <strong>30 times</strong></li>
+<li>Two <strong>auralisations</strong> are used</li>
+<li>The <strong>auralisation switches after trial 120</strong> and is counterbalanced over participants</li>
+</ul>
+<p>Three <strong>pause phases</strong> are offered, which don't need to be taken:</p>
+<ul>
+<li>After <strong>60, 120, and 180 trials</strong></li>
+</ul>
+<p><strong>Intermediate ratings</strong> are collected after <strong>every 30 trials</strong> (3 times per auralization).</p>
+<ul>
+<li>Two questions anwered on a 9-point Likert scale (don't agree - fully agree) in VR. 
+-- Social Presence: Ich habe den Eindruck, dass die Begrüßung gerade von einer anwesenden Person kommen könnte. 
+-- Subjective Realism: Der klang was so wie in einem Seminarraum. </li>
+</ul>
+<h3 id="trial-loop">Trial Loop<a class="headerlink" href="#trial-loop" title="Permanent link">&para;</a></h3>
+<p>Each trial follows the same loop:</p>
+<ol>
+<li>The <strong>audio stimulus</strong> is played</li>
+<li>The participant <strong>places the speaker</strong></li>
+<li>The participant <strong>confirms the position</strong></li>
+</ol>
+<p>The next audio stimulus is then played and the process repeats.</p>
+<h3 id="ratings">Ratings<a class="headerlink" href="#ratings" title="Permanent link">&para;</a></h3>
+<p>After <strong>every 20 trials</strong>, participants rate two statements on a <strong>Likert scale</strong>:</p>
+<p><strong>Social Presence</strong></p>
+<blockquote>
+<p>„Ich habe den Eindruck, dass die Begrüßung gerade von einer anwesenden Person kommen könnte.“</p>
+</blockquote>
+<p><strong>Subjective Realism</strong></p>
+<blockquote>
+<p>„Der Klang war so wie in einem Seminarraum.“</p>
+</blockquote>
+<p><img alt="Rating Screen 1" src="../assets/roundrobin_experiment_ratings_1.png" /></p>
+<p><img alt="Rating Screen 2" src="../assets/roundrobin_experiment_ratings_2.png" /></p>
+<hr />
+<h2 id="after-experiment-questionnaire">After-Experiment Questionnaire<a class="headerlink" href="#after-experiment-questionnaire" title="Permanent link">&para;</a></h2>
+<p>After the experiment, presence is estimated using the multimodal presence scale (MPS) according to <a href="https://doi.org/10.1016/j.chb.2017.02.066">Makransky et al. (2017)↗</a>. </p>
+<hr />
+<h1 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h1>
+<p><a href="https://doi.org/10.1051/aacus/2024064">S. Roßkopf, L.O.H. Kroczek, F. Stärz, M. Blau, S. van de Par, A. Mühlberger:↗</a> The impact of binaural auralizations on sound source localization and social presence in audiovisual virtual reality: converging evidence from placement and eye-tracking paradigms. Acta Acustica 8,72 (2024)</p>
+<p><a href="https://doi.org/10.1051/aacus/2020034">M. Balu, A. Budnik, M. Fallahi, H. Steffens, S. D. Ewert, S. van de Par:↗</a> Toward realistic binaural auralizations – perceptual comparison between measurement and simulation-based auralizations and the real room for a classroom scenario. Acta Acustica 5, 8 (2021)</p>
+<p><a href="https://doi.org/10.1016/j.chb.2017.02.066">G. Makransky, L. Lilleholt, A. Aaby:↗</a> Development and validation of the Multimodal Presence Scale for virtual reality environments: a confirmatory factor analysis and item response theory approach, Computers in Human Behavior 72 (2017) 276–285.</p>
+<hr />
+<figure>
+  <img alt="" src="../assets/logo_audictiveDFG_RR_small.png" />
+</figure>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../projectstructure/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Project Structure">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Project Structure
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../logfiles/" class="md-footer__link md-footer__link--next" aria-label="Next: Log Files">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Log Files
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy 2026 Institute for Hearing Technology and Acoustics (IHTA), RWTH Aachen University    
+
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.sections","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+    
+  </body>
+</html>

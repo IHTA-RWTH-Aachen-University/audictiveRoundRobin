@@ -1,0 +1,25 @@
+# UE BUILD
+
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# UE PLUGIN BUILD
+
+Plugins/*/Intermediate
+Plugins/*/Saved
+
+# UE CONTENT
+
+Content/Developers/
+Content/Collections
+
+# VS
+.vs/
+*.sln
+
+# EXPERIMENT OUTPUT
+
+Logs/*
+!Logs/README_LOGS.md
