@@ -1,9 +1,5 @@
 # Audictive Round Robin
 
-<p align="center">
-<img src="Docs/docs/assets/roundrobin.png" />
-</p>
-
 **AUDICTIVE Round Robin** is an experiment designed to assess the reproducibility of results in audiovisual research using shared virtual reality (VR) setups. We want to put research data management into practice. A good exchange of experiments, audiovisual scenes, and the techniques used is only possible if all the various steps are well documented and available. Only in this way are reproducible experiments possible. The **AUDICTIVE Round Robin** will represent one step towards more reproducible research in acoustics by collecting data from different institutes and systematically comparing approaches in implementing and conducting listening experiments. By doing this, we will be able to identify best practices and pave the way for a comprehensive and reproducible study design, execution, and evaluation. 
 
 For a full overview of the project, please refer to the [documentation](https://ihta-rwth-aachen-university.github.io/audictiveRoundRobin/).
