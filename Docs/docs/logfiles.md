@@ -108,7 +108,6 @@ ABC123; 3; 2; 5
 | Subjective Realism | Likert scale rating |
 
 ---
----
 
 ## MPS Logs
 
